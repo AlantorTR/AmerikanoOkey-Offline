@@ -12,20 +12,21 @@
 <p align="center">
   <a href="https://alantortr.github.io/amerikano-okey/"><strong>🕹️ Tarayıcıda Hemen Oyna (Web Edition)</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/AlantorTR/AmerikanoOkey-Offline/releases/tag/v0.2.2-beta"><strong>🖥️ Windows x64 İndir (v0.2.2-beta)</strong></a>
+  <a href="https://github.com/AlantorTR/AmerikanoOkey-Offline/releases/tag/v0.2.3-beta"><strong>🖥️ Windows x64 İndir (v0.2.3-beta)</strong></a>
   &nbsp;·&nbsp;
   <a href="https://alantortr.github.io/"><strong>🌐 Alantor Studios</strong></a>
 </p>
 
 ---
 
-## Ürün Özellikleri
+## Ürün Özellikleri (`v0.2.3-beta`)
 
 - **Ücretsiz ve Reklamsız:** Hesap oluşturma, reklam, uygulama içi satın alma veya takipçi (telemetri) yoktur.
 - **13 Ellik Gerçek Amerikano Okey:** Artan seri ve küt açılışları, 12. el 5 Çift ve 13. el Düz Okey kuralları.
+- **Fiziksel Dizilime Dayalı Açılış (`v0.2.3-beta`):** *Akıllı Diz oyuncuya yardımcı olur. Eli Aç oyuncunun oluşturduğu fiziksel dizilimi uygular.* Dağınık taşlar otomatik toplanmaz; yalnızca ıstakanızda yan yana dizdiğiniz geçerli gruplar açılır.
 - **3 Yapay Zekâ Rakibi ve 3 Zorluk Seviyesi:** Kolay, Orta ve Zor seviyelerinde gizli taşlara erişmeyen adil stratejik yapay zekâ.
-- **Akıllı Taş Sıralama & Hamle Önerileri:** Sağ kontrol panelinden Akıllı Diz, Seri / Küt / Çift Diz ve stratejik hamle önizlemeleri.
-- **Otomatik Kayıt ve Kaldığın Yerden Devam:** Maç durumunuz yerel cihazınızda otomatik kaydedilir.
+- **Akıllı Taş Sıralama & Hamle Önerileri:** Sağ kontrol panelinden Akıllı Diz, Seri / Küt / Çift / Normal Diz ve önizlemeli açılış/işleme akışı.
+- **Otomatik Kayıt ve Kaldığın Yerden Devam:** Maç durumunuz ve fiziksel ıstaka diziliminiz yerel cihazınızda otomatik kaydedilir.
 - **Windows Çevrimdışı & Masaüstü Web Edition:** Windows x64'te tamamen çevrimdışı (Setup EXE veya Portable ZIP) ya da masaüstü tarayıcıda (Chrome, Edge, Firefox — WebGL2) kurulumsuz oynayın.
 - **Oyun İçi Arayüz Dili:** Türkçe.
 
@@ -35,22 +36,20 @@
 
 ## Gerçek Oyun Ekran Görüntüleri
 
-| Ana Menü (`v0.2.2-beta`) | Gerçek 3D Oynanış (`SC-01` Ege Terası) |
+| Ana Menü | Gerçek 3D Oynanış (`SC-01` Ege Terası) |
 |---|---|
 | ![Ana Menü](./assets/shot_main_menu_v022.png) | ![Gerçek Oynanış](./assets/shot_gameplay_1080p.png) |
 
 ---
 
-## İndirme ve Kurulum (`v0.2.2-beta`)
+## İndirme ve Kurulum (`v0.2.3-beta`)
 
-Tüm paketler [Releases (`v0.2.2-beta`)](https://github.com/AlantorTR/AmerikanoOkey-Offline/releases/tag/v0.2.2-beta) sayfasında yer alır:
+Tüm paketler [Releases (`v0.2.3-beta`)](https://github.com/AlantorTR/AmerikanoOkey-Offline/releases/tag/v0.2.3-beta) sayfasında yer alır:
 
-1. **Windows x64 Kurulum (`AlantorAmerikanoOkey-v0.2.2-beta-Setup-Windows-x64.exe`):** Yönetici yetkisi gerektirmez; mevcut `v0.2.1-beta` kayıtlarınız ve ayarlarınız korunur.
-2. **Windows x64 Taşınabilir (`AlantorAmerikanoOkey-v0.2.2-beta-Portable-Windows-x64.zip`):** Klasöre çıkarın ve `Alantor Amerikano Okey.exe` dosyasını çalıştırın.
+1. **Windows x64 Kurulum (`AlantorAmerikanoOkey-v0.2.3-beta-Setup-Windows-x64.exe`):** Yönetici yetkisi gerektirmez; mevcut `v0.2.2-beta` kayıtlarınız ve ayarlarınız korunur.
+2. **Windows x64 Taşınabilir (`AlantorAmerikanoOkey-v0.2.3-beta-Portable-Windows-x64.zip`):** Klasöre çıkarın ve `Alantor Amerikano Okey.exe` dosyasını çalıştırın.
 3. **SHA-256 Doğrulaması:** İndirdiğiniz dosyanın özet değerini `SHA256SUMS.txt` ile karşılaştırın.
 4. **SmartScreen Bilgilendirmesi:** İlk Windows sürümleri kod imzası olmadan yayımlanmaktadır; SHA-256 doğrulaması sonrasında uyarı penceresinde *Ek bilgi → Yine de çalıştır* seçeneğini kullanabilirsiniz. Güvenlik yazılımınızı kapatmayın.
-
-Kurulum, oynanış ve bilinen sorunlar rehberleri (`KURULUM_REHBERI.pdf`, `NASIL_OYNANIR.pdf`, `SURUM_NOTLARI.md`, `BILINEN_SORUNLAR.md`) release paketleriyle birlikte sunulur.
 
 ---
 
