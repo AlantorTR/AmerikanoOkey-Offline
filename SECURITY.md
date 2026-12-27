@@ -4,5 +4,5 @@ Alantor Amerikano Okey Offline tamamen çevrimdışı çalışan, ağ bağlantı
 
 ## Güvenlik Açığı Bildirimi
 Kurulum paketinde, web dağıtımında veya paket bütünlüğünde bir güvenlik sorunu fark ederseniz:
-- Lütfen herkese açık Issue açmak yerine doğrudan güvenlik bildirimi kanalını kullanın: `[PLACEHOLDER: security@alantorstudios.example veya GitHub Private Security Advisory]`
+- Lütfen herkese açık Issue açmak yerine GitHub üzerinden özel güvenlik bildirimi kanalını kullanın: https://github.com/AlantorTR/AmerikanoOkey-Offline/security/advisories/new
 - Her resmi sürümün bütünlüğünü `SHA256SUMS.txt` dosyasındaki özet değerleriyle doğrulayabilirsiniz.

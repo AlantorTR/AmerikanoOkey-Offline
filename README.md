@@ -20,10 +20,12 @@
 
 ## İndir & Oyna / Download & Play
 
-- **Resmi Tanıtım Sitesi:** https://alantor-studios.pages.dev
+- **Resmi Tanıtım Sitesi:** https://alantortr.github.io/
+- **Tarayıcıda Oyna (Masaüstü Web — Chrome / Edge / Firefox):** https://alantortr.github.io/amerikano-okey/
 - **Windows x64 (Setup EXE & Portable ZIP):** https://github.com/AlantorTR/AmerikanoOkey-Offline/releases/tag/v0.2.1-beta
-- **Tarayıcıda Oyna (Masaüstü Web — Chrome / Edge / Firefox):** https://alantor-okey-offline.pages.dev
+- **Hata & Öneri Bildirimi (Issues):** https://github.com/AlantorTR/AmerikanoOkey-Offline/issues
 - **SHA-256 Doğrulama:** [SHA256SUMS.txt](./SHA256SUMS.txt)
+- **Oyun Dili / Interface Language:** Türkçe *(Turkish UI only in v0.2.1-beta)*
 
 ### Windows SmartScreen Bilgilendirmesi
 İlk halka açık Windows sürümü imzasızdır. Kurulum dosyasını çalıştırırken Windows Defender SmartScreen *"Bilgisayarı korudu / Bilinmeyen yayımcı"* uyarısı gösterebilir. Dosyayı [SHA256SUMS.txt](./SHA256SUMS.txt) ile doğruladıktan sonra **Ek bilgi → Yine de çalıştır** seçeneğini kullanabilirsiniz. Güvenlik yazılımınızı devre dışı bırakmanız **kesinlikle önerilmez**.
