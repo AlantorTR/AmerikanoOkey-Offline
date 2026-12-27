@@ -1,48 +1,67 @@
-# Alantor Amerikano Okey Offline
+<p align="center">
+  <img src="./assets/banner_campaign_a.webp" alt="Alantor Amerikano Okey Offline — Bir çay, bir gün batımı, bir el daha." width="100%" />
+</p>
 
-**Alantor Studios** tarafından geliştirilen ücretsiz, reklamsız ve çevrimdışı 3D Amerikano Okey masa oyunu.
+<h1 align="center">Alantor Amerikano Okey Offline</h1>
 
-> **English Summary:** *Alantor Amerikano Okey Offline* is a free, ad-free, offline 3D Amerikano Okey tabletop game by Alantor Studios featuring a complete 13-round rules engine, three fair AI difficulty levels, realistic Aegean sunset balcony atmosphere, and 72 audio assets. Available for Windows x64 and Desktop Web (WebGL2).
+<p align="center">
+  <strong>Bir çay, bir gün batımı, bir el daha.</strong><br/>
+  Alantor Studios tarafından geliştirilen ücretsiz, reklamsız ve çevrimdışı 3D Amerikano Okey masa oyunu.
+</p>
 
-![Alantor Amerikano Okey Offline](./media/shot-gameplay-1080p.png)
-
----
-
-## Özellikler / Features
-
-- **Eksiksiz 13 El Amerikano Okey Motoru:** Küt, seri, karışık el, 5 çift (12. el) ve Düz Okey (13. el).
-- **Adil Stratejik Yapay Zekâ (Kolay · Orta · Zor):** Hiçbir AI gizli taşlara erişemez; taş dağıtımı kriptografik rastgelelikle yapılır.
-- **3D Ege Balkonu & 72 Ses Varlığı:** Refined Vintage taşlar, ceviz ıstakalar, zümrüt çuha masa, onaylı `Dengeli` kamera ve doğal ambiyans sesleri.
-- **Akıllı Istaka Araçları:** Akıllı Diz, Seri Diz, Küt Diz, Çift Diz ve sağ daraltılabilir kontrol paneli.
-- **Tamamen Çevrimdışı & Gizlilik Dostu:** Hesap yok, reklam yok, veri toplama yok.
-
----
-
-## İndir & Oyna / Download & Play
-
-- **Resmi Tanıtım Sitesi:** https://alantortr.github.io/
-- **Tarayıcıda Oyna (Masaüstü Web — Chrome / Edge / Firefox):** https://alantortr.github.io/amerikano-okey/
-- **Windows x64 (Setup EXE & Portable ZIP):** https://github.com/AlantorTR/AmerikanoOkey-Offline/releases/tag/v0.2.1-beta
-- **Hata & Öneri Bildirimi (Issues):** https://github.com/AlantorTR/AmerikanoOkey-Offline/issues
-- **SHA-256 Doğrulama:** [SHA256SUMS.txt](./SHA256SUMS.txt)
-- **Oyun Dili / Interface Language:** Türkçe *(Turkish UI only in v0.2.1-beta)*
-
-### Windows SmartScreen Bilgilendirmesi
-İlk halka açık Windows sürümü imzasızdır. Kurulum dosyasını çalıştırırken Windows Defender SmartScreen *"Bilgisayarı korudu / Bilinmeyen yayımcı"* uyarısı gösterebilir. Dosyayı [SHA256SUMS.txt](./SHA256SUMS.txt) ile doğruladıktan sonra **Ek bilgi → Yine de çalıştır** seçeneğini kullanabilirsiniz. Güvenlik yazılımınızı devre dışı bırakmanız **kesinlikle önerilmez**.
+<p align="center">
+  <a href="https://alantortr.github.io/amerikano-okey/"><strong>🕹️ Tarayıcıda Hemen Oyna (Web Edition)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/AlantorTR/AmerikanoOkey-Offline/releases/tag/v0.2.2-beta"><strong>🖥️ Windows x64 İndir (v0.2.2-beta)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://alantortr.github.io/"><strong>🌐 Alantor Studios</strong></a>
+</p>
 
 ---
 
-## Alantor Amerikano Okey Online — Çok Yakında
-Çok oyunculu arkadaş masaları, genel lobi ve isteğe bağlı sesli/görüntülü masa sohbeti içeren **Alantor Amerikano Okey Online** ayrı bir ürün olarak geliştirme aşamasındadır. Bahis ve pay-to-win içermeyecektir.
+## Ürün Özellikleri
+
+- **Ücretsiz ve Reklamsız:** Hesap oluşturma, reklam, uygulama içi satın alma veya takipçi (telemetri) yoktur.
+- **13 Ellik Gerçek Amerikano Okey:** Artan seri ve küt açılışları, 12. el 5 Çift ve 13. el Düz Okey kuralları.
+- **3 Yapay Zekâ Rakibi ve 3 Zorluk Seviyesi:** Kolay, Orta ve Zor seviyelerinde gizli taşlara erişmeyen adil stratejik yapay zekâ.
+- **Akıllı Taş Sıralama & Hamle Önerileri:** Sağ kontrol panelinden Akıllı Diz, Seri / Küt / Çift Diz ve stratejik hamle önizlemeleri.
+- **Otomatik Kayıt ve Kaldığın Yerden Devam:** Maç durumunuz yerel cihazınızda otomatik kaydedilir.
+- **Windows Çevrimdışı & Masaüstü Web Edition:** Windows x64'te tamamen çevrimdışı (Setup EXE veya Portable ZIP) ya da masaüstü tarayıcıda (Chrome, Edge, Firefox — WebGL2) kurulumsuz oynayın.
+- **Oyun İçi Arayüz Dili:** Türkçe.
+
+> *Not: Üstteki ana banner sinematik tanıtım sanatıdır. Aşağıdaki görseller doğrudan gerçek 3D oyun motorundan alınmış oynanış ekran görüntüleridir.*
 
 ---
 
-## Belgeler & Destek
+## Gerçek Oyun Ekran Görüntüleri
 
-- [Kurulum Rehberi](./docs/KURULUM_REHBERI.md)
-- [Nasıl Oynanır](./docs/NASIL_OYNANIR.md)
-- [Sürüm Notları](./CHANGELOG.md)
-- [Bilinen Sorunlar](./KNOWN_ISSUES.md)
-- [Güvenlik Politikası](./SECURITY.md)
-- [Kullanım Koşulları (Freeware EULA)](./LICENSE.txt)
-- [Üçüncü Taraf Lisansları](./THIRD_PARTY_LICENSES.txt)
+| Ana Menü (`v0.2.2-beta`) | Gerçek 3D Oynanış (`SC-01` Ege Terası) |
+|---|---|
+| ![Ana Menü](./assets/shot_main_menu_v022.png) | ![Gerçek Oynanış](./assets/shot_gameplay_1080p.png) |
+
+---
+
+## İndirme ve Kurulum (`v0.2.2-beta`)
+
+Tüm paketler [Releases (`v0.2.2-beta`)](https://github.com/AlantorTR/AmerikanoOkey-Offline/releases/tag/v0.2.2-beta) sayfasında yer alır:
+
+1. **Windows x64 Kurulum (`AlantorAmerikanoOkey-v0.2.2-beta-Setup-Windows-x64.exe`):** Yönetici yetkisi gerektirmez; mevcut `v0.2.1-beta` kayıtlarınız ve ayarlarınız korunur.
+2. **Windows x64 Taşınabilir (`AlantorAmerikanoOkey-v0.2.2-beta-Portable-Windows-x64.zip`):** Klasöre çıkarın ve `Alantor Amerikano Okey.exe` dosyasını çalıştırın.
+3. **SHA-256 Doğrulaması:** İndirdiğiniz dosyanın özet değerini `SHA256SUMS.txt` ile karşılaştırın.
+4. **SmartScreen Bilgilendirmesi:** İlk Windows sürümleri kod imzası olmadan yayımlanmaktadır; SHA-256 doğrulaması sonrasında uyarı penceresinde *Ek bilgi → Yine de çalıştır* seçeneğini kullanabilirsiniz. Güvenlik yazılımınızı kapatmayın.
+
+Kurulum, oynanış ve bilinen sorunlar rehberleri (`KURULUM_REHBERI.pdf`, `NASIL_OYNANIR.pdf`, `SURUM_NOTLARI.md`, `BILINEN_SORUNLAR.md`) release paketleriyle birlikte sunulur.
+
+---
+
+## Geri Bildirim ve Hata Bildirimi
+
+Hata raporları, kural geri bildirimleri ve öneriler için [GitHub Issues](https://github.com/AlantorTR/AmerikanoOkey-Offline/issues) sayfasını kullanabilirsiniz.
+
+---
+
+## Lisans ve Üçüncü Taraf Atıfları
+
+- **Alantor Amerikano Okey Offline** kişisel ve ticari olmayan kullanım için ücretsiz (Freeware) ve kapalı kaynaklıdır.
+- Açık kaynak bileşenler (Three.js — MIT, Electron — MIT, Chromium, TypeScript — Apache-2.0) ile 3D doku ve ses varlıklarının (CC0 1.0 / CC BY 4.0 / Public Domain) tam atıfları uygulama içindeki **Hakkında** ekranında ve `THIRD_PARTY_LICENSES.txt` dosyasında yer alır.
+- **Geliştirici:** [Alantor Studios](https://alantortr.github.io/)
