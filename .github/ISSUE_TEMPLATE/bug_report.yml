@@ -1,0 +1,35 @@
+name: Hata Bildirimi / Bug Report
+description: Oyun kuralı, görsel, ses veya performans hatası bildirin.
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows x64 (Setup EXE)
+        - Windows x64 (Portable ZIP)
+        - Web Edition (Chrome)
+        - Web Edition (Edge)
+        - Web Edition (Firefox)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Sürüm / Version
+      placeholder: "v0.2.1-beta / Public RC"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Hata Açıklaması ve Adımlar
+      placeholder: "Ne oldu? Hangi elde ve hangi hamlede yaşandı?"
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Hakkında -> Tanılama JSON (Varsa)
+      placeholder: "Gizlilik dostu tanılama özetini buraya yapıştırabilirsiniz."

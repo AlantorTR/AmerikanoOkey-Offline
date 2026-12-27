@@ -1,0 +1,11 @@
+name: Özellik / İyileştirme Önerisi
+description: Alantor Amerikano Okey Offline için önerilerinizi paylaşın.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Öneriniz
+      placeholder: "Hangi iyileştirme oyun deneyiminizi daha keyifli hale getirir?"
+    validations:
+      required: true

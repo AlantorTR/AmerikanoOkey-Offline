@@ -1,0 +1,73 @@
+﻿================================================================================
+ALANTOR AMERIKANO OKEY v0.2.1-beta â€” LISANS VE UCUNCU TARAF BILDIRIMLERI
+Alantor Studios | Public Release (Windows x64 & Web Edition)
+================================================================================
+
+1. PROJE VE MARKA HAKLARI
+--------------------------------------------------------------------------------
+- Alantor Amerikano Okey yazilimi, oyun kurallari motoru, yapay zeka, ozel
+  Blender 3D modelleri (okey taslari, istakalar, masa, cay/su bardaklari,
+  tabak, kasik, not defteri, kalem, balkon mimarisi) ve Alantor Studios
+  resmi logosu (Alantor Logo.webp / BRAND-00) Alantor Studios'a aittir.
+
+2. ACIK KAYNAK YAZILIM BILESENLERI
+--------------------------------------------------------------------------------
+- Electron (v45.8.2) â€” MIT License
+  Copyright (c) Electron contributors / OpenJS Foundation
+  Chromium ucuncu taraf lisans bildirimleri uygulama dizinindeki
+  LICENSES.chromium.html dosyasinda eksiksiz olarak yer almaktadir.
+- Three.js (v0.187.0) â€” MIT License
+  Copyright (c) 2010-2026 three.js authors (https://threejs.org/)
+- TypeScript â€” Apache License 2.0 (yalnizca derleme araci)
+- Vite â€” MIT License (yalnizca derleme araci)
+- Sistem Fontlari: Windows yerlesik sistem fontlari (Georgia, Segoe UI)
+  kullanilmakta olup harici ucuncu taraf font dosyasi dagitilmamaktadir.
+
+3. CC BY 4.0 ATIF GEREKTIREN 3D VE PANORAMA VARLIKLARI
+   (Ticari kullanim, duzenleme ve yeniden dagitim izinlidir â€” Atif zorunludur)
+--------------------------------------------------------------------------------
+[Panoramalar â€” Wikimedia Commons, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)]
+- PAN-03A & PAN-05: Photo "Gunesin batisi Gumuldur, Izmir, Turkiye"
+  by BIG-K006 via Wikimedia Commons, licensed under CC BY 4.0
+  (cropped and extended for seamless game skybox).
+- PAN-03B: Photo "2024-10-05 Sunset in Mediterannean sea"
+  by Alexkom000 via Wikimedia Commons, licensed under CC BY 4.0
+  (cropped to 16:9).
+
+[3D Bitki Modelleri â€” Sketchfab, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)]
+- SF-01: "Old olive tree" by massive-graphisme
+  https://sketchfab.com/3d-models/old-olive-tree-6328df8a0f214143a880a72b86db2ab4
+- SF-03: "Olive tree 2" by b_nealie
+  https://sketchfab.com/3d-models/olive-tree-2-cde7b00c8b0e41b39b71842a2ed4a78b
+- SF-07: "CC0 Olive, Olea europaea" by ffish.asia / floraZia.com (CC0 / CC BY 4.0)
+  https://sketchfab.com/3d-models/cc0-olive-olea-europaea-f35eeab5a8b54047811b4e3c5de2a9e3
+- SF-09: "Bougainvillea [Day 26]" by Keith Ito
+  https://sketchfab.com/3d-models/bougainvillea-day-26-83fa4bf428f7444c80b8ca67d3f43477
+- SF-11: "Bougainvillea Flowering Tree Realistic 3D Model" by Arif | 3D Assets
+  https://sketchfab.com/3d-models/bougainvillea-flowering-tree-realistic-3d-model-e0eeadb411aa445dbf5d86581c77227a
+- SF-12: "Bougainvillea" by BenisonS
+  https://sketchfab.com/3d-models/bougainvillea-02fd760652ab48b085c5d46cf9d89676
+
+(Not: CC BY-NC-SA lisansli SF-29 kesinlikle reddedilmis ve pakete dahil edilmemistir.)
+
+4. CC0 1.0 PUBLIC DOMAIN 3D, DOKU, HDRI VE SES VARLIKLARI
+   (https://creativecommons.org/publicdomain/zero/1.0/)
+--------------------------------------------------------------------------------
+- HDRI & PBR Dokular: Poly Haven (belfast_sunset_puresky_2k.hdr) ve ambientCG
+  ceviz ahsap, cuha, seramik, tas duvar PBR dokulari â€” CC0 1.0 Universal.
+- 3D Calilar (SF-14, SF-15, SF-16): Stuffin3D.com via Sketchfab â€” CC0 1.0.
+- 72/72 Ses Varligi (aok_audio_bank_v1.aokbank):
+  * Kenney (54 Casino Sound Effects, Interface Sounds) â€” CC0 1.0
+  * artisticdude (RPG Sound Pack) â€” CC0 1.0
+  * jasinski & qubodup (Beach Ocean Waves) â€” CC0 1.0
+  * IgnasD (Wind) â€” CC0 1.0
+  * Wikimedia Commons / NPS (Cape May Shorebirds) â€” Public Domain
+
+5. AI DESTEKLI GORSEL VARLIKLAR
+--------------------------------------------------------------------------------
+- Ana menu arka plani (BG-03A) ve SC-01 panorama uzantisi (OP-03):
+  Proje icin ozel olarak yapay zeka destekli uretilmis ve islenmistir.
+  (Kapali beta dagitimi kapsaminda kullanilir; ticari/kamusal yayin oncesi
+  guncel kullanim kosullarinin nihai hukuki kontrolu onerilir.)
+================================================================================
+

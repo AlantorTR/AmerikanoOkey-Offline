@@ -1,0 +1,27 @@
+ALANTOR AMERIKANO OKEY OFFLINE — SON KULLANICI LISANS SOZLESMESI (FREEWARE EULA TASLAGI)
+Copyright (c) 2026 Alantor Studios. Tum haklari saklidir.
+
+1. LISANS KAPSAMI
+Alantor Studios, "Alantor Amerikano Okey Offline" yazilimini kisisel ve ticari olmayan
+eglence amacli olarak ucretsiz indirmeniz, kurmaniz ve oynamaniz icin devredilemez,
+munhasir olmayan bir kullanim hakki tanir. Bu yazilim acik kaynakli degildir.
+
+2. KISITLAMALAR
+Alantor Studios'un yazili izni olmaksizin:
+- Yazilimi satamaz, kiralayamaz veya ticari amacla yeniden dagitamazsiniz.
+- Yazilimi yeniden paketleyip baska bir urun veya marka altinda yayinlayamazsiniz.
+- Alantor Studios adini ve resmi logosunu izinsiz ticari amacla kullanamazsiniz.
+- Yurutulebilir dosyalari yururlukteki kanunlarin izin verdigi olcude tersine muhendislige
+  tabi tutamaz veya kaynak kodu cikarmaya calisamazsiniz.
+
+3. UCUNCU TARAF BILESENLER
+Bu urun Electron, Chromium, Three.js ve CC BY 4.0 / CC0 lisansli ucuncu taraf varliklar
+icerir. Bu bilesenlerin lisans kosullari THIRD_PARTY_LICENSES.txt dosyasinda ayri olarak
+belirtilmistir ve kendi lisanslarina tabidir.
+
+4. GARANTI REDDI
+Yazilim "OLDUGU GIBI" (AS-IS) sunulmaktadir. Alantor Studios, belirli bir amaca uygunluk
+veya kesintisiz calisma konusunda acik ya da zimni garanti vermez.
+
+(Not: Bu metin halka acik ucretsiz dagitim icin hazirlanmis taslaktir; ticari yayin oncesi
+hukuki gozden gecirme onerilir.)
